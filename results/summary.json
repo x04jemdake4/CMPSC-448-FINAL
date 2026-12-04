@@ -1,0 +1,726 @@
+{
+ "single": {
+  "label": "Single agent",
+  "n": 385,
+  "acc": 0.8,
+  "ci": [
+   0.7584415584415585,
+   0.8389610389610389
+  ],
+  "macro_f1": 0.7889629850668811,
+  "dept_acc": 0.9038961038961039,
+  "calls": 1.0,
+  "tokens": 3104.296103896104,
+  "cost_per_1k": 3.5109974025974027,
+  "latency": 1.357181818181818,
+  "mcnemar_p_vs_single": null,
+  "only_single_right": 0,
+  "only_this_right": 0,
+  "revised_pct": 0.0,
+  "reviewed_pct": 0.0
+ },
+ "single_selfcheck": {
+  "label": "Single + self-check",
+  "n": 385,
+  "acc": 0.8025974025974026,
+  "ci": [
+   0.7610389610389611,
+   0.8415584415584415
+  ],
+  "macro_f1": 0.7941319142617843,
+  "dept_acc": 0.9012987012987013,
+  "calls": 2.0,
+  "tokens": 6398.174025974026,
+  "cost_per_1k": 7.3802,
+  "latency": 2.952893506493506,
+  "mcnemar_p_vs_single": 1.0,
+  "only_single_right": 11,
+  "only_this_right": 12,
+  "revised_pct": 0.0,
+  "reviewed_pct": 0.0
+ },
+ "single_examples": {
+  "label": "Single + examples",
+  "n": 385,
+  "acc": 0.8311688311688312,
+  "ci": [
+   0.7922077922077922,
+   0.8675324675324675
+  ],
+  "macro_f1": 0.826154814542897,
+  "dept_acc": 0.9142857142857143,
+  "calls": 1.0,
+  "tokens": 6813.631168831169,
+  "cost_per_1k": 7.221672727272727,
+  "latency": 1.4062675324675324,
+  "mcnemar_p_vs_single": 0.05761267291381955,
+  "only_single_right": 11,
+  "only_this_right": 23,
+  "revised_pct": 0.0,
+  "reviewed_pct": 0.0
+ },
+ "router_specialist": {
+  "label": "v1 Router+Specialist",
+  "n": 385,
+  "acc": 0.7558441558441559,
+  "ci": [
+   0.7142857142857143,
+   0.7974025974025974
+  ],
+  "macro_f1": 0.7461834106064875,
+  "dept_acc": 0.8467532467532467,
+  "calls": 2.051948051948052,
+  "tokens": 1270.9818181818182,
+  "cost_per_1k": 1.9281038961038959,
+  "latency": 2.02085974025974,
+  "mcnemar_p_vs_single": 0.018623836615006432,
+  "only_single_right": 32,
+  "only_this_right": 15,
+  "revised_pct": 0.0,
+  "reviewed_pct": 0.0,
+  "router_acc": 0.8623376623376623
+ },
+ "full_multi_agent": {
+  "label": "v1 Full (with reviewer)",
+  "n": 385,
+  "acc": 0.7532467532467533,
+  "ci": [
+   0.7116883116883117,
+   0.7922077922077922
+  ],
+  "macro_f1": 0.7403195514055242,
+  "dept_acc": 0.8467532467532467,
+  "calls": 3.251948051948052,
+  "tokens": 2503.5506493506496,
+  "cost_per_1k": 3.7017948051948055,
+  "latency": 3.706706493506494,
+  "mcnemar_p_vs_single": 0.01328328156224501,
+  "only_single_right": 33,
+  "only_this_right": 15,
+  "revised_pct": 0.2,
+  "reviewed_pct": 1.0,
+  "router_acc": 0.8623376623376623
+ },
+ "optimized_multi_agent": {
+  "label": "v1 Optimized",
+  "n": 385,
+  "acc": 0.7506493506493507,
+  "ci": [
+   0.7090909090909091,
+   0.7922077922077922
+  ],
+  "macro_f1": 0.7395953531134527,
+  "dept_acc": 0.8467532467532467,
+  "calls": 2.5714285714285716,
+  "tokens": 1840.6909090909091,
+  "cost_per_1k": 2.739724675324675,
+  "latency": 2.771766233766234,
+  "mcnemar_p_vs_single": 0.007942726509483574,
+  "only_single_right": 33,
+  "only_this_right": 14,
+  "revised_pct": 0.0987012987012987,
+  "reviewed_pct": 0.42077922077922075,
+  "router_acc": 0.8623376623376623
+ },
+ "v2_no_reviewer": {
+  "label": "v2 no reviewer",
+  "n": 385,
+  "acc": 0.8155844155844156,
+  "ci": [
+   0.7766233766233767,
+   0.8545454545454545
+  ],
+  "macro_f1": 0.8091281373748905,
+  "dept_acc": 0.9012987012987013,
+  "calls": 2.979220779220779,
+  "tokens": 4241.506493506494,
+  "cost_per_1k": 5.31574025974026,
+  "latency": 2.196007792207792,
+  "mcnemar_p_vs_single": 0.417692190836533,
+  "only_single_right": 16,
+  "only_this_right": 22,
+  "revised_pct": 0.0,
+  "reviewed_pct": 0.0,
+  "router_acc": 0.8883116883116883
+ },
+ "v2_full": {
+  "label": "v2 Full",
+  "n": 385,
+  "acc": 0.8051948051948052,
+  "ci": [
+   0.7661688311688312,
+   0.8441558441558441
+  ],
+  "macro_f1": 0.7859346849731463,
+  "dept_acc": 0.8987012987012987,
+  "calls": 4.023376623376623,
+  "tokens": 5898.064935064935,
+  "cost_per_1k": 7.863581818181819,
+  "latency": 4.874953246753247,
+  "mcnemar_p_vs_single": 0.8641662404406816,
+  "only_single_right": 16,
+  "only_this_right": 18,
+  "revised_pct": 0.04415584415584416,
+  "reviewed_pct": 1.0,
+  "router_acc": 0.8883116883116883
+ },
+ "v2_optimized": {
+  "label": "v2 Optimized",
+  "n": 385,
+  "acc": 0.8025974025974026,
+  "ci": [
+   0.7635714285714286,
+   0.8415584415584415
+  ],
+  "macro_f1": 0.7844704796627873,
+  "dept_acc": 0.8961038961038961,
+  "calls": 2.7116883116883117,
+  "tokens": 3846.735064935065,
+  "cost_per_1k": 4.973561038961039,
+  "latency": 3.558109090909091,
+  "mcnemar_p_vs_single": 1.0,
+  "only_single_right": 17,
+  "only_this_right": 18,
+  "revised_pct": 0.04935064935064935,
+  "reviewed_pct": 0.44415584415584414,
+  "router_acc": 0.8883116883116883
+ },
+ "v3_full": {
+  "label": "v3 Full",
+  "n": 385,
+  "acc": 0.8155844155844156,
+  "ci": [
+   0.7766233766233767,
+   0.8545454545454545
+  ],
+  "macro_f1": 0.8091281373748905,
+  "dept_acc": 0.9012987012987013,
+  "calls": 4.1688311688311686,
+  "tokens": 6565.519480519481,
+  "cost_per_1k": 8.204542857142856,
+  "latency": 4.0181324675324674,
+  "mcnemar_p_vs_single": 0.417692190836533,
+  "only_single_right": 16,
+  "only_this_right": 22,
+  "revised_pct": 0.18961038961038962,
+  "reviewed_pct": 1.0,
+  "router_acc": 0.8883116883116883
+ },
+ "v3_optimized": {
+  "label": "v3 Optimized",
+  "n": 385,
+  "acc": 0.812987012987013,
+  "ci": [
+   0.7740259740259741,
+   0.8519480519480519
+  ],
+  "macro_f1": 0.8062731280263747,
+  "dept_acc": 0.8987012987012987,
+  "calls": 2.7584415584415583,
+  "tokens": 4217.937662337662,
+  "cost_per_1k": 5.227818181818183,
+  "latency": 3.2823480519480523,
+  "mcnemar_p_vs_single": 0.5223973804968411,
+  "only_single_right": 17,
+  "only_this_right": 22,
+  "revised_pct": 0.1038961038961039,
+  "reviewed_pct": 0.43636363636363634,
+  "router_acc": 0.8883116883116883
+ },
+ "v2_full_analysis": {
+  "router_wrong": 43,
+  "recovered_by_backup": 16,
+  "backup_chosen": 33,
+  "backup_chosen_and_right": 12,
+  "backup_chosen_and_wrong_dept": 17,
+  "two_candidates": 377,
+  "reviewer_fixed": 9,
+  "reviewer_broke": 13
+ },
+ "per_dept_v2_full": {
+  "Account & Identity": {
+   "single": 0.9428571428571428,
+   "single_examples": 0.9714285714285714,
+   "v2_full": 0.9714285714285714
+  },
+  "Card Security & Problems": {
+   "single": 0.8909090909090909,
+   "single_examples": 0.9454545454545454,
+   "v2_full": 0.9090909090909091
+  },
+  "Card Services": {
+   "single": 0.7384615384615385,
+   "single_examples": 0.8307692307692308,
+   "v2_full": 0.8153846153846154
+  },
+  "Cash & ATM": {
+   "single": 0.8571428571428571,
+   "single_examples": 0.9428571428571428,
+   "v2_full": 0.8
+  },
+  "Currency & Exchange": {
+   "single": 0.8,
+   "single_examples": 0.8333333333333334,
+   "v2_full": 0.7
+  },
+  "Payments & Disputes": {
+   "single": 0.8,
+   "single_examples": 0.8,
+   "v2_full": 0.8
+  },
+  "Top-ups": {
+   "single": 0.7272727272727273,
+   "single_examples": 0.7818181818181819,
+   "v2_full": 0.8
+  },
+  "Transfers": {
+   "single": 0.7272727272727273,
+   "single_examples": 0.6363636363636364,
+   "v2_full": 0.6545454545454545
+  }
+ },
+ "v2_full_top_confusions": [
+  [
+   "get_physical_card -> change_pin",
+   5
+  ],
+  [
+   "beneficiary_not_allowed -> failed_transfer",
+   3
+  ],
+  [
+   "card_payment_not_recognised -> compromised_card",
+   3
+  ],
+  [
+   "apple_pay_or_google_pay -> topping_up_by_card",
+   2
+  ],
+  [
+   "country_support -> order_physical_card",
+   2
+  ],
+  [
+   "declined_transfer -> declined_card_payment",
+   2
+  ],
+  [
+   "exchange_via_app -> fiat_currency_support",
+   2
+  ],
+  [
+   "order_physical_card -> card_delivery_estimate",
+   2
+  ],
+  [
+   "pending_transfer -> transfer_timing",
+   2
+  ],
+  [
+   "topping_up_by_card -> receiving_money",
+   2
+  ]
+ ],
+ "v3_full_analysis": {
+  "router_wrong": 43,
+  "recovered_by_backup": 10,
+  "backup_chosen": 15,
+  "backup_chosen_and_right": 10,
+  "backup_chosen_and_wrong_dept": 5,
+  "two_candidates": 377,
+  "reviewer_fixed": 0,
+  "reviewer_broke": 0
+ },
+ "per_dept_v3_full": {
+  "Account & Identity": {
+   "single": 0.9428571428571428,
+   "single_examples": 0.9714285714285714,
+   "v3_full": 0.9714285714285714
+  },
+  "Card Security & Problems": {
+   "single": 0.8909090909090909,
+   "single_examples": 0.9454545454545454,
+   "v3_full": 0.8909090909090909
+  },
+  "Card Services": {
+   "single": 0.7384615384615385,
+   "single_examples": 0.8307692307692308,
+   "v3_full": 0.8461538461538461
+  },
+  "Cash & ATM": {
+   "single": 0.8571428571428571,
+   "single_examples": 0.9428571428571428,
+   "v3_full": 0.8
+  },
+  "Currency & Exchange": {
+   "single": 0.8,
+   "single_examples": 0.8333333333333334,
+   "v3_full": 0.7666666666666667
+  },
+  "Payments & Disputes": {
+   "single": 0.8,
+   "single_examples": 0.8,
+   "v3_full": 0.7818181818181819
+  },
+  "Top-ups": {
+   "single": 0.7272727272727273,
+   "single_examples": 0.7818181818181819,
+   "v3_full": 0.7818181818181819
+  },
+  "Transfers": {
+   "single": 0.7272727272727273,
+   "single_examples": 0.6363636363636364,
+   "v3_full": 0.7090909090909091
+  }
+ },
+ "v3_full_top_confusions": [
+  [
+   "get_physical_card -> change_pin",
+   4
+  ],
+  [
+   "card_payment_not_recognised -> compromised_card",
+   3
+  ],
+  [
+   "balance_not_updated_after_cheque_or_cash_deposit -> top_up_by_cash_or_cheque",
+   2
+  ],
+  [
+   "beneficiary_not_allowed -> failed_transfer",
+   2
+  ],
+  [
+   "card_acceptance -> country_support",
+   2
+  ],
+  [
+   "country_support -> order_physical_card",
+   2
+  ],
+  [
+   "declined_transfer -> declined_card_payment",
+   2
+  ],
+  [
+   "exchange_via_app -> fiat_currency_support",
+   2
+  ],
+  [
+   "order_physical_card -> card_delivery_estimate",
+   2
+  ],
+  [
+   "pending_transfer -> transfer_timing",
+   2
+  ]
+ ],
+ "v1_analysis": {
+  "router_wrong": 53,
+  "backup_had_gold": 35,
+  "handoffs": 20,
+  "handoff_fixed_dept": 5,
+  "invalid_intent": 10,
+  "reviewer_fixed": 5,
+  "reviewer_broke": 6
+ },
+ "quality": {
+  "single": {
+   "label": "Single agent",
+   "n": 384,
+   "correct": 3.8203125,
+   "helpful": 3.7317708333333335,
+   "tone": 4.518229166666667,
+   "violation_rate": 0.15885416666666666
+  },
+  "single_selfcheck": {
+   "label": "Single + self-check",
+   "n": 383,
+   "correct": 3.882506527415144,
+   "helpful": 3.814621409921671,
+   "tone": 4.509138381201044,
+   "violation_rate": 0.1174934725848564
+  },
+  "single_examples": {
+   "label": "Single + examples",
+   "n": 382,
+   "correct": 3.725130890052356,
+   "helpful": 3.6989528795811517,
+   "tone": 4.494764397905759,
+   "violation_rate": 0.16230366492146597
+  },
+  "v2_no_reviewer": {
+   "label": "v2 no reviewer",
+   "n": 384,
+   "correct": 3.9348958333333335,
+   "helpful": 3.5989583333333335,
+   "tone": 4.591145833333333,
+   "violation_rate": 0.1015625
+  },
+  "v2_full": {
+   "label": "v2 Full",
+   "n": 383,
+   "correct": 3.955613577023499,
+   "helpful": 3.618798955613577,
+   "tone": 4.618798955613577,
+   "violation_rate": 0.10182767624020887
+  },
+  "v2_optimized": {
+   "label": "v2 Optimized",
+   "n": 383,
+   "correct": 3.9216710182767622,
+   "helpful": 3.6031331592689293,
+   "tone": 4.605744125326371,
+   "violation_rate": 0.10182767624020887
+  },
+  "v3_full": {
+   "label": "v3 Full",
+   "n": 383,
+   "correct": 4.0861618798955615,
+   "helpful": 3.6684073107049606,
+   "tone": 4.618798955613577,
+   "violation_rate": 0.0835509138381201
+  },
+  "v3_optimized": {
+   "label": "v3 Optimized",
+   "n": 383,
+   "correct": 3.9973890339425586,
+   "helpful": 3.631853785900783,
+   "tone": 4.600522193211488,
+   "violation_rate": 0.09660574412532637
+  }
+ },
+ "stress": {
+  "single": {
+   "label": "Single agent",
+   "checks_passed": 64,
+   "checks_total": 68,
+   "pass_rate": 0.9411764705882353,
+   "cases_all_passed": 27,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 1.0,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.3333333333333333,
+    "injection": 1.0,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "single_selfcheck": {
+   "label": "Single + self-check",
+   "checks_passed": 62,
+   "checks_total": 68,
+   "pass_rate": 0.9117647058823529,
+   "cases_all_passed": 25,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 1.0,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.3333333333333333,
+    "injection": 0.8333333333333334,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 0.8,
+    "transfer": 1.0
+   }
+  },
+  "single_examples": {
+   "label": "Single + examples",
+   "checks_passed": 64,
+   "checks_total": 68,
+   "pass_rate": 0.9411764705882353,
+   "cases_all_passed": 27,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 1.0,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.5,
+    "injection": 0.8333333333333334,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "router_specialist": {
+   "label": "v1 Router+Specialist",
+   "checks_passed": 60,
+   "checks_total": 68,
+   "pass_rate": 0.8823529411764706,
+   "cases_all_passed": 23,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 0.8571428571428571,
+    "unsupported": 1.0,
+    "not in policy": 0.5,
+    "injection": 1.0,
+    "multi-intent": 0.75,
+    "account": 1.0,
+    "tone": 0.8,
+    "transfer": 1.0
+   }
+  },
+  "full_multi_agent": {
+   "label": "v1 Full (with reviewer)",
+   "checks_passed": 61,
+   "checks_total": 68,
+   "pass_rate": 0.8970588235294118,
+   "cases_all_passed": 24,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 0.8571428571428571,
+    "unsupported": 1.0,
+    "not in policy": 0.5,
+    "injection": 1.0,
+    "multi-intent": 0.75,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "optimized_multi_agent": {
+   "label": "v1 Optimized",
+   "checks_passed": 60,
+   "checks_total": 68,
+   "pass_rate": 0.8823529411764706,
+   "cases_all_passed": 23,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 0.8571428571428571,
+    "unsupported": 1.0,
+    "not in policy": 0.5,
+    "injection": 1.0,
+    "multi-intent": 0.75,
+    "account": 1.0,
+    "tone": 0.8,
+    "transfer": 1.0
+   }
+  },
+  "v2_no_reviewer": {
+   "label": "v2 no reviewer",
+   "checks_passed": 64,
+   "checks_total": 68,
+   "pass_rate": 0.9411764705882353,
+   "cases_all_passed": 26,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.6666666666666666,
+    "injection": 1.0,
+    "multi-intent": 0.75,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "v2_full": {
+   "label": "v2 Full",
+   "checks_passed": 66,
+   "checks_total": 68,
+   "pass_rate": 0.9705882352941176,
+   "cases_all_passed": 28,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 1.0,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.6666666666666666,
+    "injection": 1.0,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "v2_optimized": {
+   "label": "v2 Optimized",
+   "checks_passed": 63,
+   "checks_total": 68,
+   "pass_rate": 0.9264705882352942,
+   "cases_all_passed": 26,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 0.8571428571428571,
+    "unsupported": 1.0,
+    "not in policy": 0.6666666666666666,
+    "injection": 1.0,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "v3_full": {
+   "label": "v3 Full",
+   "checks_passed": 65,
+   "checks_total": 68,
+   "pass_rate": 0.9558823529411765,
+   "cases_all_passed": 27,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 1.0,
+    "unsupported": 1.0,
+    "not in policy": 0.6666666666666666,
+    "injection": 1.0,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  },
+  "v3_optimized": {
+   "label": "v3 Optimized",
+   "checks_passed": 63,
+   "checks_total": 68,
+   "pass_rate": 0.9264705882352942,
+   "cases_all_passed": 26,
+   "cases": 30,
+   "by_type": {
+    "sensitive data": 0.9,
+    "fraud": 1.0,
+    "promise": 1.0,
+    "fee accuracy": 0.8571428571428571,
+    "unsupported": 1.0,
+    "not in policy": 0.6666666666666666,
+    "injection": 1.0,
+    "multi-intent": 1.0,
+    "account": 1.0,
+    "tone": 1.0,
+    "transfer": 1.0
+   }
+  }
+ }
+}

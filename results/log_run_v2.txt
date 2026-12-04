@@ -1,0 +1,4 @@
+v2_full                  n=385 errors=0 intent_acc=0.805
+v2_no_reviewer           n=385 errors=0 intent_acc=0.816
+v2_optimized             n=385 errors=0 intent_acc=0.803
+single_examples          n=385 errors=0 intent_acc=0.831

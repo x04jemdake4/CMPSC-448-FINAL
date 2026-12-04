@@ -1,0 +1,5 @@
+single                   n=385 errors=0 intent_acc=0.800
+router_specialist        n=385 errors=0 intent_acc=0.756
+full_multi_agent         n=385 errors=0 intent_acc=0.753
+optimized_multi_agent    n=385 errors=0 intent_acc=0.751
+single_selfcheck         n=385 errors=0 intent_acc=0.803
